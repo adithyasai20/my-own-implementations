@@ -1,0 +1,11 @@
+torch==2.10.0+cu128
+--extra-index-url https://download.pytorch.org/whl/cu128
+torchvision==0.25.0+cu128
+--extra-index-url https://download.pytorch.org/whl/cu128
+
+transformers>=4.30.0
+scikit-learn>=1.2.0
+Pillow>=9.0.0
+opencv-python>=4.5.0
+numpy>=1.22.0
+matplotlib>=3.5.0

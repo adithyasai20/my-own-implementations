@@ -1,0 +1,5 @@
+venv
+paper2/__pycache__
+paper1/__pycache__
+paper2/checkpoints
+outputs
